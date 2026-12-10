@@ -7,7 +7,6 @@
 
 - [쇼핑몰 관리 도구 (ShopTool)](https://shoptool.kr)
 - [반려동물 전문 쇼핑몰](https://smartstore.naver.com/radara)
-- [AI 로또봇](https://lottobot.site)
 
 ## 📞 연락처
 
